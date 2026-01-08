@@ -1,0 +1,50 @@
+/* THEME 3: GOLDEN HARVEST */
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+
+.stApp {
+    background-color: #fff8e1; /* Warm Wheat */
+    font-family: 'Lato', sans-serif;
+}
+
+h1, h2, h3 {
+    color: #e65100 !important; /* Burnt Orange */
+}
+
+/* Cards */
+.css-card {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 8px 16px rgba(230, 81, 0, 0.1);
+    border: 1px solid #ffe0b2;
+}
+
+h4 {
+    color: #fb8c00 !important;
+}
+
+/* Button */
+div.stButton > button {
+    background: linear-gradient(45deg, #ff6f00, #ffca28) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 12px !important;
+    padding: 16px !important;
+    font-size: 1.1rem !important;
+    box-shadow: 0 4px 15px rgba(255, 111, 0, 0.3) !important;
+}
+
+div.stButton > button:hover {
+    box-shadow: 0 6px 20px rgba(255, 111, 0, 0.5) !important;
+    transform: scale(1.02);
+}
+
+/* Result Box */
+.result-box {
+    background-color: #fff3e0;
+    color: #e65100;
+    border: 2px dashed #ff9800;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+}
